@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Options Paper Trade",
+    "slug": "fno-paper-trade", 
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.mindsetarchitect.papertrade",
+      "versionCode": 1
+    },
+    "plugins": [
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "089c6497-ee4c-442f-854b-ac309e992054"
+      }
+    }
+  }
+}
